@@ -52,9 +52,9 @@ export const DIFERENCIAIS: Diferencial[] = [
 ]
 
 export const DEPOIMENTOS: Depoimento[] = [
-  { name: 'Mariana Costa',   role: 'Arquiteta',  avatar: 'MC', text: 'Dois anos com um problema de tireoide ignorado por outros médicos. Na primeira consulta com o Dr. André, foi identificado e tratado. É diferente quando alguém realmente ouve.' },
-  { name: 'Roberto Almeida', role: 'Advogado',   avatar: 'RA', text: 'Saí da consulta de rotina com um plano claro para os próximos seis meses. Nunca havia tido isso antes. A clareza é impressionante.' },
-  { name: 'Patrícia Lima',   role: 'Professora', avatar: 'PL', text: 'Três ajustes no tratamento até o resultado certo. Paciência, rigor e disponibilidade. Raridade.' },
+  { name: 'Mariana Costa',   role: 'Arquiteta',  avatar: 'MC', stars: 5, text: 'Dois anos com um problema de tireoide ignorado por outros médicos. Na primeira consulta com o Dr. André, foi identificado e tratado. É diferente quando alguém realmente ouve.' },
+  { name: 'Roberto Almeida', role: 'Advogado',   avatar: 'RA', stars: 5, text: 'Saí da consulta de rotina com um plano claro para os próximos seis meses. Nunca havia tido isso antes. A clareza é impressionante.' },
+  { name: 'Patrícia Lima',   role: 'Professora', avatar: 'PL', stars: 5, text: 'Três ajustes no tratamento até o resultado certo. Paciência, rigor e disponibilidade. Raridade.' },
 ]
 
 export const ESPECIALIDADES_SELECT = [
